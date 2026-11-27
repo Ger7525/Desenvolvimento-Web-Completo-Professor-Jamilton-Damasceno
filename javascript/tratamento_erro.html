@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Tratamento de Erros</title>
+</head>
+<body>
+   <h1>Tratamento de erros</h1>
+      <script>
+
+         //Netflix
+
+         var video = Array()
+
+         video[1] = Array()
+         video[1] ['nome'] = 'Fullmetal alchemist'
+         video[1] ['categoria'] = 'Anime'
+
+         function getVideo(video){
+            // lógica
+            // 
+            try{
+            console.log(video[0]['nome'])
+
+            }catch(e){
+               console.log('Agora sim podemos tratar esse erro')
+
+               throw new Error('Não se preocupe estamos resolvendo ')
+
+
+            } finally{
+
+               console.log('sempre passa por aqui (try / catch)')
+            }
+            
+            console.log('A aplicação não morreu')
+         }
+
+         function tratarErro(e){
+              // lógica para registrar o erro no serviodor 
+
+              console.log(e)
+
+         }
+
+         getVideo(video)
+
+
+      </script>
+   
+</body>
+</html>

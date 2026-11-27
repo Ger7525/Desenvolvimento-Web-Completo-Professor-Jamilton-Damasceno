@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Bom window</title>
+<script>
+
+   var janela
+
+   function abrirPopUp(){
+     janela = window.open('http://www.google.com', 'nova_janela', 'width=400, height=200')
+   }
+
+   function fecharPopUp(){
+      janela.close()
+   }
+   function imprimirPagina(){
+      window.print()
+   }
+
+
+</script>
+
+
+
+
+</head>
+<body>
+<button onclick="abrirPopUp()" >Abrir janela</button>
+
+<button onclick="fechaPopUp()">fecha janela</button>
+
+<button onclick="imprimirPagina()">imprimir</button>
+
+
+   
+</body>
+</html>
