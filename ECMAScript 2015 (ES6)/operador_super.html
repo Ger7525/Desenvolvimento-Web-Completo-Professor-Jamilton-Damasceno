@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Pilar de Herança</title>
+</head>
+<body>
+
+   <script>
+
+      class Animal{
+         constructor(cor, tamanho, peso){
+            this.cor = cor
+            this.tamanho = tamanho
+            this.peso = peso
+         }
+         dormir(){
+            console.log('Dormir')
+         }
+      }
+
+     class Passaro extends Animal{
+      constructor(bico, cor, tamanho, peso){
+         super(cor, tamanho, peso)
+         this.bico = bico
+      }
+      voar(){
+         console.log('Voar')
+      }
+     
+     }
+     class  Papagaio extends Passaro{
+      constructor(sabeFalar, cor, tamanho, peso){
+         super('Médio', cor, tamanho, peso)
+         this.sabefalar = sabeFalar
+      }
+      falar(){
+         console.log('Sabe falar')
+      }     
+   }
+
+   let papagaio = new Papagaio(true, 'vermelho', 15, 250)
+   console.log(papagaio)
+
+    let papagaio2 = new Papagaio(false, 'azul', 10, 150)
+   console.log(papagaio2)
+     
+
+
+
+
+   </script>
+   
+</body>
+</html>

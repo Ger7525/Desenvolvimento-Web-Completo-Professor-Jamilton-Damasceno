@@ -11,11 +11,16 @@
 <script>
  // 3 escopo: global, funão e bloco
    
-   if(true){
-      let serie = 'Friends'
-   }
+  let serie = 'friends'
 
-   console.log(serie)
+  {
+   let serie = 'The walking dead'
+   console.log('Dentro do bloco ' +serie)
+
+
+
+  }
+  console.log('Fora do bloco ' + serie)
 
    
 

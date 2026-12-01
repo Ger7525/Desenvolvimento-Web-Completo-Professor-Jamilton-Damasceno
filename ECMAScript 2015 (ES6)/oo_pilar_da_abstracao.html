@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Pilar da abstração</title>
+</head>
+<body>
+   <script>
+      // modelo da entidade
+      class ContaBancaria{
+         constructor(agencia, numeroConta, saldo, limite){
+            this.agencia = 1075
+            this.numeroConta = 835155
+            this.saldo = 50
+            this.limite = 450
+         }
+         depositar(valorDeposito){
+            this.saldo += valorDeposito
+
+         }
+         sacar(valorSaque){
+            this.saldo -= valorSaque   
+         }
+         consultarSaldo(){
+            return this.saldo
+         }
+      }
+
+      let x = new ContaBancaria()
+      let y = new ContaBancaria()
+
+      console.log(x.consultarSaldo())
+
+      x.depositar(500)
+
+      console.log(x.consultarSaldo())
+
+      x.sacar(150)
+
+      console.log(x.consultarSaldo())
+
+      console.log(y.consultarSaldo())
+
+      y.depositar(1500)
+
+      console.log(y.consultarSaldo())
+
+      y.sacar(975)
+
+      console.log(y.consultarSaldo())
+
+
+
+
+
+
+   </script>
+   
+</body>
+</html>

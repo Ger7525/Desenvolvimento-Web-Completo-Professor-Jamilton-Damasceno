@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Pilar da abstração</title>
+</head>
+<body>
+   <script>
+    // um sofware de marcenaria
+    // cadeira e sofá
+
+    // paradigma procedural
+
+    // cadeira 
+      /*
+    let cadeiras = Array()
+
+    cadeiras[0] = Array()
+    cadeiras[0]['qtde_pernas'] = 4
+    cadeiras[0]['Giratória'] = false
+    cadeiras[0]['cor'] = 'azul'
+
+    cadeiras[1] = Array()
+    cadeiras[1]['qtde_pernas'] = 1
+    cadeiras[1]['Giratória'] = true
+    cadeiras[1]['cor'] = 'verde'
+
+
+
+    function girar_cadeira(indice){
+      if(cadeiras[indice]['Giratória'] === true){
+         console.log('Girou')
+      }else{
+         console.log('Cadeira não gira')
+      }
+    }
+
+    function adicionarCadeira(qtde_pernas, giratoria, cor){
+      let = cadeira = Array()
+
+      cadeira['qtda_pernas'] = qtde_pernas
+      cadeira['giratória'] = giratoria 
+      cadeira['cor'] = cor
+
+      cadeiras.push(cadeira)
+
+
+
+
+    }
+
+    adicionarCadeira(4, false, 'Amarela')
+   
+    console.log(cadeiras)
+
+    adicionarCadeira(1, true, 'Vermelha')
+     
+    console.log(cadeiras)
+
+         */
+    // paradigma de OO
+
+    class Cadeira{
+      constructor(qtde_pernas, giratoria, cor){
+         this.qtde_pernas = qtde_pernas
+         this.giratoria = giratoria
+         this.cor = cor 
+
+      }
+
+      girarCadeira(){
+         if(this.giratoria === true){
+            console.log('Girol')
+         }else{
+            console.log('A cadeira não gira')
+         }
+
+      }
+    }
+
+    
+
+    let cadeiras = Array()
+    cadeiras.push(new Cadeira(4, false, 'vermelha'))
+    cadeiras.push(new Cadeira(1, true, 'Verde'))
+
+    console.log(cadeiras)
+
+    class Sofas{
+      constructor(qtde_lugares, retratio, cor){
+         this.qtde_lugares = qtde_lugares
+         this.retratio = retratio
+         this.cor = cor
+      }
+      sofaRetratio(){
+         if(this.retratio === true){
+            console.log('Esse sofá é Retratio')
+         }else{
+            console.log('Esse sofá não é retratio')
+         }
+      }
+
+      
+
+    }
+
+
+    let sofas = Array()
+
+    sofas.push(new Sofas(3, true, 'Marfin'))
+    sofas.push(new Sofas(4, false, 'terracota'))
+    sofas.push(new Sofas(2, true, 'Verde Oliva'))
+
+    console.log(sofas)
+
+    sofas.push(new Sofas(1, true, 'preto'))
+
+    console.log(sofas)
+
+    console.log(sofas[0], sofas[3])
+
+    
+    
+
+
+
+
+   </script>
+   
+</body>
+</html>
